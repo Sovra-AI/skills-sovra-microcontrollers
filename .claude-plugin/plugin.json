@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-microcontrollers",
+  "description": "Program ESP32, ESP8266, Arduino and other small boards plugged into this computer: set them up, build projects in Sovra's Code workspace, upload with one click and read what they say back. Anything that installs software or writes to a board asks you first."
+}
